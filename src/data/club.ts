@@ -135,6 +135,24 @@ export const seasons: { season: string; summary: string; results: TournamentResu
   },
 ]
 
+export const tryoutInfo = {
+  season: 'Winter',
+  days: [
+    { date: 'January 18', weekday: 'Mon' },
+    { date: 'January 19', weekday: 'Tue' },
+    { date: 'January 20', weekday: 'Wed' },
+  ],
+  shortDates: 'Jan 18–20',
+  time: '9–11 PM',
+  location: 'Varsity Pickleball Club',
+  signupUrl:
+    'https://docs.google.com/forms/d/e/1FAIpQLSeXufr60WegiZjslM8M7peN4l5VoIBp0X0s0eJIOcwfyBFeUQ/viewform',
+  // Promotion (banner, nav link, home callouts) hides itself after this moment.
+  endsAt: new Date('2027-01-20T23:00:00-05:00'),
+}
+
+export const tryoutsOpen = () => new Date() < tryoutInfo.endsAt
+
 export const clubFoundedYear = 2022
 
 export const donationUrl = 'https://www.gofundme.com/f/67xmdk-support-the-michigan-pickleball-club'

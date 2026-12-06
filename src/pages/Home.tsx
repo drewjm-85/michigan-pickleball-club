@@ -1,8 +1,10 @@
 import { Link } from 'react-router-dom'
-import { clubFoundedYear, donationUrl, seasons, sponsors } from '../data/club'
+import { clubFoundedYear, donationUrl, seasons, sponsors, tryoutInfo, tryoutsOpen } from '../data/club'
 import { galleryPhotos, heroPhoto, sponsorLogos } from '../data/gallery'
 
 export default function Home() {
+  const showTryouts = tryoutsOpen()
+
   return (
     <div>
       <section className="bg-navy text-white relative overflow-hidden">
@@ -23,12 +25,21 @@ export default function Home() {
               Michigan Pickleball Club
             </h1>
             <div className="mt-8 flex flex-wrap gap-3">
-              <Link
-                to="/results"
-                className="bg-maize text-navy font-display uppercase tracking-wide text-sm px-6 py-3 hover:bg-maize-soft transition-colors"
-              >
-                See Our Results
-              </Link>
+              {showTryouts ? (
+                <Link
+                  to="/tryouts"
+                  className="bg-maize text-navy font-display uppercase tracking-wide text-sm px-6 py-3 hover:bg-maize-soft transition-colors"
+                >
+                  {tryoutInfo.season} Tryouts — {tryoutInfo.shortDates}
+                </Link>
+              ) : (
+                <Link
+                  to="/results"
+                  className="bg-maize text-navy font-display uppercase tracking-wide text-sm px-6 py-3 hover:bg-maize-soft transition-colors"
+                >
+                  See Our Results
+                </Link>
+              )}
               <Link
                 to="/contact"
                 className="border border-white/40 text-white font-display uppercase tracking-wide text-sm px-6 py-3 hover:border-maize hover:text-maize transition-colors"
@@ -48,6 +59,39 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {showTryouts && (
+        <section className="mx-auto max-w-6xl px-4 sm:px-6 pt-16">
+          <div className="bg-navy text-white px-6 py-10 sm:px-10 sm:py-12 flex flex-col md:flex-row md:items-center justify-between gap-8 border-l-8 border-maize">
+            <div>
+              <p className="font-mono-num text-maize text-xs tracking-[0.2em] uppercase mb-3">
+                Now Registering
+              </p>
+              <h2 className="text-white text-2xl sm:text-3xl">{tryoutInfo.season} Tryouts</h2>
+              <p className="text-white/80 mt-2 max-w-md normal-case font-body">
+                {tryoutInfo.shortDates} · {tryoutInfo.time} · {tryoutInfo.location}.
+                All skill levels welcome.
+              </p>
+            </div>
+            <div className="flex flex-col gap-3 shrink-0">
+              <a
+                href={tryoutInfo.signupUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="bg-maize text-navy font-display uppercase tracking-wide text-sm px-8 py-4 hover:bg-maize-soft transition-colors whitespace-nowrap text-center"
+              >
+                Sign Up Now →
+              </a>
+              <Link
+                to="/tryouts"
+                className="text-center text-white/80 hover:text-maize text-xs font-display uppercase tracking-wide underline underline-offset-4"
+              >
+                Tryout details
+              </Link>
+            </div>
+          </div>
+        </section>
+      )}
 
       <section className="mx-auto max-w-6xl px-4 sm:px-6 py-16 grid gap-12 lg:grid-cols-[1.1fr_0.9fr]">
         <div>

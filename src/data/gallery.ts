@@ -79,6 +79,11 @@ export const sponsorLogos = {
   Muev: muevLogo,
 } as const
 
+export const tryoutsPagePhoto = {
+  src: tryoutPairOriginal,
+  alt: 'Two club members on an indoor pickleball court holding paddles',
+}
+
 export const execPhotos = {
   'Leland Branco': lelandPhoto,
   'Caleb Hyun': calebPhoto,
