@@ -1,11 +1,15 @@
+import type { ReactNode } from 'react'
+
 export default function PageHero({
   eyebrow,
   title,
   lede,
+  children,
 }: {
   eyebrow: string
   title: string
   lede?: string
+  children?: ReactNode
 }) {
   return (
     <div className="bg-navy text-white">
@@ -19,6 +23,7 @@ export default function PageHero({
             {lede}
           </p>
         )}
+        {children}
       </div>
     </div>
   )

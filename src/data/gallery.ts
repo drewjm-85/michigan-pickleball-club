@@ -79,6 +79,11 @@ export const sponsorLogos = {
   Muev: muevLogo,
 } as const
 
+export const tryoutsPagePhoto = {
+  src: tournamentTeamCourt,
+  alt: 'Five Michigan Pickleball Club players posing at the net in club jerseys',
+}
+
 export const execPhotos = {
   'Leland Branco': lelandPhoto,
   'Caleb Hyun': calebPhoto,

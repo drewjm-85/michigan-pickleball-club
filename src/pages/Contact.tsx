@@ -1,6 +1,7 @@
 import PageHero from '../components/PageHero'
+import { clubEmail } from '../data/club'
 
-const EMAIL = 'michiganpickleballclub@gmail.com'
+const EMAIL = clubEmail
 const INSTAGRAM_HANDLE = '@michiganpickleballclub'
 const INSTAGRAM_URL = 'https://instagram.com/michiganpickleballclub'
 
@@ -56,7 +57,7 @@ export default function Contact() {
         </div>
 
         <p className="text-ink-soft text-sm text-center max-w-xl mx-auto mt-8">
-          Questions about the club, results, or sponsorship — reach out
+          Questions about the club, tryouts, results, or sponsorship — reach out
           any time.
         </p>
       </section>

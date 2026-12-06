@@ -1,8 +1,10 @@
 import { Link } from 'react-router-dom'
-import { clubFoundedYear, donationUrl, seasons, sponsors } from '../data/club'
+import { clubFoundedYear, donationUrl, seasons, sponsors, tryoutInfo, tryoutsOpen } from '../data/club'
 import { galleryPhotos, heroPhoto, sponsorLogos } from '../data/gallery'
 
 export default function Home() {
+  const showTryouts = tryoutsOpen()
+
   return (
     <div>
       <section className="bg-navy text-white relative overflow-hidden">
@@ -23,12 +25,21 @@ export default function Home() {
               Michigan Pickleball Club
             </h1>
             <div className="mt-8 flex flex-wrap gap-3">
-              <Link
-                to="/results"
-                className="bg-maize text-navy font-display uppercase tracking-wide text-sm px-6 py-3 hover:bg-maize-soft transition-colors"
-              >
-                See Our Results
-              </Link>
+              {showTryouts ? (
+                <Link
+                  to="/tryouts"
+                  className="bg-maize text-navy font-display uppercase tracking-wide text-sm px-6 py-3 hover:bg-maize-soft transition-colors"
+                >
+                  {tryoutInfo.season} Tryouts: {tryoutInfo.shortDates}
+                </Link>
+              ) : (
+                <Link
+                  to="/results"
+                  className="bg-maize text-navy font-display uppercase tracking-wide text-sm px-6 py-3 hover:bg-maize-soft transition-colors"
+                >
+                  See Our Results
+                </Link>
+              )}
               <Link
                 to="/contact"
                 className="border border-white/40 text-white font-display uppercase tracking-wide text-sm px-6 py-3 hover:border-maize hover:text-maize transition-colors"
