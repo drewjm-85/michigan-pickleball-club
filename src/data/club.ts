@@ -142,7 +142,7 @@ export const tryoutInfo = {
     { date: 'Jan 18', weekday: 'Mon' },
     { date: 'Jan 20', weekday: 'Wed' },
   ],
-  shortDates: 'Jan 18 & 20',
+  shortDates: 'Jan 18 or Jan 20',
   time: '9–11 PM',
   location: 'Varsity Pickleball Club',
   callbacks: 'Monday, Jan 25',

@@ -104,7 +104,7 @@ export default function Layout() {
 
       {tryoutsOpen() && (
         <div className="bg-maize text-navy text-center text-sm font-medium py-2 px-4">
-          {tryoutInfo.season} tryouts are {tryoutInfo.shortDates} at {tryoutInfo.location}.{' '}
+          {tryoutInfo.season} tryouts are {tryoutInfo.shortDates} at {tryoutInfo.location}. You only need to come to one.{' '}
           <a
             href={tryoutInfo.signupUrl}
             target="_blank"

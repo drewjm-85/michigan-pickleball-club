@@ -25,10 +25,21 @@ export default function Tryouts() {
         title={`${tryoutInfo.season} Tryouts`}
         lede={
           open
-            ? "Tryouts are a fun night no matter your skill level. If you're interested, sign up."
+            ? undefined
             : `${tryoutInfo.season} tryouts are over. Follow us on Instagram to hear about the next ones.`
         }
       >
+        {open && (
+          <div className="mt-6">
+            <p className="font-display uppercase text-white text-2xl sm:text-3xl tracking-wide">
+              {first.weekday}, {first.date} <span className="text-maize">or</span> {second.weekday}, {second.date}
+            </p>
+            <p className="mt-3 text-white/80 text-lg leading-relaxed max-w-2xl">
+              {tryoutInfo.time} at {tryoutInfo.location}. <strong className="text-white font-semibold">You only need to come to one night.</strong>{' '}
+              Tryouts are fun no matter your skill level, so if you're interested, sign up.
+            </p>
+          </div>
+        )}
         {open && (
           <div className="mt-8 flex flex-col sm:flex-row sm:items-center gap-4">
             <a
@@ -47,9 +58,9 @@ export default function Tryouts() {
       <section className="mx-auto max-w-6xl px-4 sm:px-6 py-14 grid gap-12 lg:grid-cols-[1.15fr_0.85fr] lg:items-start">
         <div>
           <dl className="border-t border-line">
-            <Row label="Round 1">
+            <Row label="Tryouts">
               {first.weekday}, {first.date} or {second.weekday}, {second.date}, {tryoutInfo.time}.
-              <span className="block text-ink-soft text-sm mt-1">Come to one of the two nights.</span>
+              <span className="block text-ink-soft text-sm mt-1">You only need to come to one night.</span>
             </Row>
             <Row label="Callbacks">{tryoutInfo.callbacks}</Row>
             <Row label="Location">{tryoutInfo.location}</Row>
