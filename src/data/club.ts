@@ -137,14 +137,20 @@ export const seasons: { season: string; summary: string; results: TournamentResu
 
 export const tryoutInfo = {
   season: 'Winter',
+  // Round 1: choose one of these nights.
   days: [
-    { date: 'January 18', weekday: 'Mon' },
-    { date: 'January 19', weekday: 'Tue' },
-    { date: 'January 20', weekday: 'Wed' },
+    { date: 'Jan 18', weekday: 'Mon' },
+    { date: 'Jan 20', weekday: 'Wed' },
   ],
-  shortDates: 'Jan 18–20',
+  shortDates: 'Jan 18 & 20',
   time: '9–11 PM',
   location: 'Varsity Pickleball Club',
+  callbacks: 'Monday, Jan 25',
+  cost: '$15',
+  lateCost: '$20',
+  signupDeadline: 'Saturday, Jan 16 at 11:59 PM EST',
+  shortDeadline: 'Sat, Jan 16',
+  lateSignupPhone: '253-797-6181',
   signupUrl:
     'https://docs.google.com/forms/d/e/1FAIpQLSeXufr60WegiZjslM8M7peN4l5VoIBp0X0s0eJIOcwfyBFeUQ/viewform',
   // Promotion (banner, nav link, home callouts) hides itself after this moment.
@@ -152,6 +158,8 @@ export const tryoutInfo = {
 }
 
 export const tryoutsOpen = () => new Date() < tryoutInfo.endsAt
+
+export const clubEmail = 'michiganpickleballclub@gmail.com'
 
 export const clubFoundedYear = 2022
 

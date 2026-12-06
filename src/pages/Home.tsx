@@ -69,8 +69,8 @@ export default function Home() {
               </p>
               <h2 className="text-white text-2xl sm:text-3xl">{tryoutInfo.season} Tryouts</h2>
               <p className="text-white/80 mt-2 max-w-md normal-case font-body">
-                {tryoutInfo.shortDates} · {tryoutInfo.time} · {tryoutInfo.location}.
-                All skill levels welcome.
+                {tryoutInfo.shortDates} (pick one) · {tryoutInfo.time} · {tryoutInfo.location}.
+                Open to all UM students, every skill level. Sign up by {tryoutInfo.shortDeadline}.
               </p>
             </div>
             <div className="flex flex-col gap-3 shrink-0">

@@ -1,6 +1,7 @@
 import PageHero from '../components/PageHero'
+import { clubEmail } from '../data/club'
 
-const EMAIL = 'michiganpickleballclub@gmail.com'
+const EMAIL = clubEmail
 const INSTAGRAM_HANDLE = '@michiganpickleballclub'
 const INSTAGRAM_URL = 'https://instagram.com/michiganpickleballclub'
 
