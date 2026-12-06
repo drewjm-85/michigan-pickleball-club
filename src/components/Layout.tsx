@@ -104,14 +104,14 @@ export default function Layout() {
 
       {tryoutsOpen() && (
         <div className="bg-maize text-navy text-center text-sm font-medium py-2 px-4">
-          {tryoutInfo.season} tryouts are {tryoutInfo.shortDates} at {tryoutInfo.location}. Sign up by {tryoutInfo.shortDeadline} —{' '}
+          {tryoutInfo.season} tryouts are {tryoutInfo.shortDates} at {tryoutInfo.location}.{' '}
           <a
             href={tryoutInfo.signupUrl}
             target="_blank"
             rel="noopener noreferrer"
             className="underline underline-offset-2 font-semibold"
           >
-            sign up now
+            Sign up by {tryoutInfo.shortDeadline}
           </a>
         </div>
       )}

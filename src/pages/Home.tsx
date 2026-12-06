@@ -30,7 +30,7 @@ export default function Home() {
                   to="/tryouts"
                   className="bg-maize text-navy font-display uppercase tracking-wide text-sm px-6 py-3 hover:bg-maize-soft transition-colors"
                 >
-                  {tryoutInfo.season} Tryouts — {tryoutInfo.shortDates}
+                  {tryoutInfo.season} Tryouts: {tryoutInfo.shortDates}
                 </Link>
               ) : (
                 <Link
@@ -59,39 +59,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
-      {showTryouts && (
-        <section className="mx-auto max-w-6xl px-4 sm:px-6 pt-16">
-          <div className="bg-navy text-white px-6 py-10 sm:px-10 sm:py-12 flex flex-col md:flex-row md:items-center justify-between gap-8 border-l-8 border-maize">
-            <div>
-              <p className="font-mono-num text-maize text-xs tracking-[0.2em] uppercase mb-3">
-                Now Registering
-              </p>
-              <h2 className="text-white text-2xl sm:text-3xl">{tryoutInfo.season} Tryouts</h2>
-              <p className="text-white/80 mt-2 max-w-md normal-case font-body">
-                {tryoutInfo.shortDates} (pick one) · {tryoutInfo.time} · {tryoutInfo.location}.
-                Open to all UM students, every skill level. Sign up by {tryoutInfo.shortDeadline}.
-              </p>
-            </div>
-            <div className="flex flex-col gap-3 shrink-0">
-              <a
-                href={tryoutInfo.signupUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="bg-maize text-navy font-display uppercase tracking-wide text-sm px-8 py-4 hover:bg-maize-soft transition-colors whitespace-nowrap text-center"
-              >
-                Sign Up Now →
-              </a>
-              <Link
-                to="/tryouts"
-                className="text-center text-white/80 hover:text-maize text-xs font-display uppercase tracking-wide underline underline-offset-4"
-              >
-                Tryout details
-              </Link>
-            </div>
-          </div>
-        </section>
-      )}
 
       <section className="mx-auto max-w-6xl px-4 sm:px-6 py-16 grid gap-12 lg:grid-cols-[1.1fr_0.9fr]">
         <div>

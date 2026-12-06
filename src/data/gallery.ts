@@ -80,8 +80,8 @@ export const sponsorLogos = {
 } as const
 
 export const tryoutsPagePhoto = {
-  src: tryoutPairOriginal,
-  alt: 'Two club members on an indoor pickleball court holding paddles',
+  src: tournamentTeamCourt,
+  alt: 'Five Michigan Pickleball Club players posing at the net in club jerseys',
 }
 
 export const execPhotos = {

@@ -153,7 +153,7 @@ export const tryoutInfo = {
   lateSignupPhone: '253-797-6181',
   signupUrl:
     'https://docs.google.com/forms/d/e/1FAIpQLSeXufr60WegiZjslM8M7peN4l5VoIBp0X0s0eJIOcwfyBFeUQ/viewform',
-  // Promotion (banner, nav link, home callouts) hides itself after this moment.
+  // Promotion (banner, nav link, home button) hides itself after this moment.
   endsAt: new Date('2027-01-20T23:00:00-05:00'),
 }
 
